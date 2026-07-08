@@ -19,14 +19,14 @@ all-features = true
 default   = ["flex-error/std", "flex-error/eyre_tracer"]
 
 [dependencies]
-penumbra-sdk-proto       = { git = "https://github.com/mizufinance/penumbra.git", rev = "2e5423bba03e4dbe51a43de0cb34b8be737498df", features = ["box-grpc", "rpc"] }
-penumbra-sdk-wallet      = { git = "https://github.com/mizufinance/penumbra.git", rev = "2e5423bba03e4dbe51a43de0cb34b8be737498df" }
-penumbra-sdk-keys        = { git = "https://github.com/mizufinance/penumbra.git", rev = "2e5423bba03e4dbe51a43de0cb34b8be737498df" }
-penumbra-sdk-ibc         = { git = "https://github.com/mizufinance/penumbra.git", rev = "2e5423bba03e4dbe51a43de0cb34b8be737498df" }
-penumbra-sdk-custody     = { git = "https://github.com/mizufinance/penumbra.git", rev = "2e5423bba03e4dbe51a43de0cb34b8be737498df" }
-penumbra-sdk-fee         = { git = "https://github.com/mizufinance/penumbra.git", rev = "2e5423bba03e4dbe51a43de0cb34b8be737498df" }
-penumbra-sdk-view        = { git = "https://github.com/mizufinance/penumbra.git", rev = "2e5423bba03e4dbe51a43de0cb34b8be737498df" }
-penumbra-sdk-transaction = { git = "https://github.com/mizufinance/penumbra.git", rev = "2e5423bba03e4dbe51a43de0cb34b8be737498df" }
+shieldd-sdk-proto       = { git = "https://github.com/mizufinance/shieldd.git", rev = "778ce3c85", features = ["box-grpc", "rpc"] }
+shieldd-sdk-wallet      = { git = "https://github.com/mizufinance/shieldd.git", rev = "778ce3c85" }
+shieldd-sdk-keys        = { git = "https://github.com/mizufinance/shieldd.git", rev = "778ce3c85" }
+shieldd-sdk-ibc         = { git = "https://github.com/mizufinance/shieldd.git", rev = "778ce3c85" }
+shieldd-sdk-custody     = { git = "https://github.com/mizufinance/shieldd.git", rev = "778ce3c85" }
+shieldd-sdk-fee         = { git = "https://github.com/mizufinance/shieldd.git", rev = "778ce3c85" }
+shieldd-sdk-view        = { git = "https://github.com/mizufinance/shieldd.git", rev = "778ce3c85" }
+shieldd-sdk-transaction = { git = "https://github.com/mizufinance/shieldd.git", rev = "778ce3c85" }
 pbjson-types = "0.7"
 shellexpand  = "3.1.1"
 
