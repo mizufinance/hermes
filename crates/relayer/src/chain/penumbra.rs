@@ -22,12 +22,12 @@ use ibc_proto::ibc::core::connection::v1::QueryConnectionRequest as RawQueryConn
 
 use ibc_relayer_types::core::ics23_commitment::commitment::CommitmentProofBytes;
 use once_cell::sync::Lazy;
-use penumbra_sdk_proto::core::app::v1::AppParametersRequest;
-use penumbra_sdk_proto::core::component::ibc::v1::IbcRelay as ProtoIbcRelay;
-use penumbra_sdk_proto::view::v1::TransactionPlannerRequest;
-use penumbra_sdk_proto::DomainType as _;
-use penumbra_sdk_transaction::txhash::TransactionId;
-use penumbra_sdk_transaction::Transaction;
+use shieldd_sdk_proto::core::app::v1::AppParametersRequest;
+use shieldd_sdk_proto::core::component::ibc::v1::IbcRelay as ProtoIbcRelay;
+use shieldd_sdk_proto::view::v1::TransactionPlannerRequest;
+use shieldd_sdk_proto::DomainType as _;
+use shieldd_sdk_transaction::txhash::TransactionId;
+use shieldd_sdk_transaction::Transaction;
 use prost::Message;
 use std::cmp::Ordering;
 use std::str::FromStr;
@@ -68,9 +68,9 @@ use ibc_relayer_types::core::ics04_channel::packet::Sequence;
 use ibc_relayer_types::core::ics23_commitment::merkle::MerkleProof;
 use ibc_relayer_types::core::ics24_host::identifier::{ChainId, ClientId};
 use ibc_relayer_types::Height as ICSHeight;
-use penumbra_sdk_keys::keys::AddressIndex;
-use penumbra_sdk_proto::box_grpc_svc::{self, BoxGrpcService};
-use penumbra_sdk_proto::{
+use shieldd_sdk_keys::keys::AddressIndex;
+use shieldd_sdk_proto::box_grpc_svc::{self, BoxGrpcService};
+use shieldd_sdk_proto::{
     core::app::v1::query_service_client::QueryServiceClient as AppQueryClient,
     custody::v1::{
         custody_service_client::CustodyServiceClient, custody_service_server::CustodyServiceServer,
@@ -80,7 +80,7 @@ use penumbra_sdk_proto::{
         view_service_client::ViewServiceClient, view_service_server::ViewServiceServer,
     },
 };
-use penumbra_sdk_view::{ViewClient, ViewServer};
+use shieldd_sdk_view::{ViewClient, ViewServer};
 
 use tendermint::time::Time as TmTime;
 use tendermint_light_client::verifier::types::LightBlock as TmLightBlock;
@@ -298,7 +298,7 @@ impl PenumbraChain {
     async fn build_penumbra_tx(
         &mut self,
         tracked_msgs: TrackedMsgs,
-    ) -> Result<penumbra_sdk_transaction::Transaction, anyhow::Error> {
+    ) -> Result<shieldd_sdk_transaction::Transaction, anyhow::Error> {
         let mut view_client = self.view_client.lock().await.clone();
         let ibc_relay_actions = tracked_msgs
             .msgs
@@ -323,7 +323,7 @@ impl PenumbraChain {
             .context("transaction planner response missing plan")?
             .try_into()?;
 
-        penumbra_sdk_wallet::build_transaction(
+        shieldd_sdk_wallet::build_transaction(
             self.config.kms_config.spend_key.full_viewing_key(),
             &mut view_client,
             &mut self.custody_client,
@@ -336,7 +336,7 @@ impl PenumbraChain {
         &mut self,
         tracked_msgs: TrackedMsgs,
         wait_for_commit: bool,
-    ) -> Result<penumbra_sdk_transaction::txhash::TransactionId, Error> {
+    ) -> Result<shieldd_sdk_transaction::txhash::TransactionId, Error> {
         let view_client = self.view_client.lock().await.clone();
         let tx = self.build_penumbra_tx(tracked_msgs).await.map_err(|e| {
             tracing::error!("error building penumbra transaction: {}", e);
@@ -520,7 +520,7 @@ impl ChainEndpoint for PenumbraChain {
         let svc = ViewServiceServer::new(svc);
         let mut view_client = ViewServiceClient::new(box_grpc_svc::local(svc));
 
-        let soft_kms = penumbra_sdk_custody::soft_kms::SoftKms::new(config.kms_config.clone());
+        let soft_kms = shieldd_sdk_custody::soft_kms::SoftKms::new(config.kms_config.clone());
         let custody_svc = CustodyServiceServer::new(soft_kms);
         let custody_client = CustodyServiceClient::new(box_grpc_svc::local(custody_svc));
 
