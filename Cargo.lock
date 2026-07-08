@@ -34,7 +34,7 @@ dependencies = [
  "toml 0.5.11",
  "tracing",
  "tracing-log 0.1.4",
- "tracing-subscriber 0.3.19",
+ "tracing-subscriber 0.3.23",
  "wait-timeout",
 ]
 
@@ -297,7 +297,7 @@ dependencies = [
 [[package]]
 name = "ark-dh-commitments"
 version = "0.4.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
 dependencies = [
  "ark-ec",
  "ark-ff",
@@ -403,7 +403,7 @@ dependencies = [
 [[package]]
 name = "ark-inner-products"
 version = "0.4.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
 dependencies = [
  "ark-ec",
  "ark-ff",
@@ -416,7 +416,7 @@ dependencies = [
 [[package]]
 name = "ark-ip-proofs"
 version = "0.4.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
 dependencies = [
  "ark-dh-commitments",
  "ark-ec",
@@ -431,6 +431,8 @@ dependencies = [
  "num-traits",
  "rayon",
  "serde",
+ "sha2 0.9.9",
+ "shieldd-sdk-proof-aggregation-trace-schema",
 ]
 
 [[package]]
@@ -1537,7 +1539,7 @@ dependencies = [
 [[package]]
 name = "cnidarium-component"
 version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -2021,7 +2023,7 @@ dependencies = [
 [[package]]
 name = "decaf377-fmd"
 version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
 dependencies = [
  "ark-ff",
  "ark-serialize",
@@ -2035,7 +2037,7 @@ dependencies = [
 [[package]]
 name = "decaf377-frost"
 version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
 dependencies = [
  "anyhow",
  "ark-ff",
@@ -2044,14 +2046,14 @@ dependencies = [
  "decaf377-rdsa",
  "frost-core 0.7.0",
  "frost-rerandomized 0.7.0",
- "penumbra-sdk-proto",
  "rand_core 0.6.4",
+ "shieldd-sdk-proto",
 ]
 
 [[package]]
 name = "decaf377-ka"
 version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
 dependencies = [
  "ark-ff",
  "decaf377",
@@ -4531,14 +4533,6 @@ dependencies = [
  "num-rational",
  "once_cell",
  "pbjson-types",
- "penumbra-sdk-custody",
- "penumbra-sdk-fee",
- "penumbra-sdk-ibc",
- "penumbra-sdk-keys",
- "penumbra-sdk-proto",
- "penumbra-sdk-transaction",
- "penumbra-sdk-view",
- "penumbra-sdk-wallet",
  "prost",
  "regex",
  "reqwest 0.11.27",
@@ -4553,6 +4547,14 @@ dependencies = [
  "serial_test",
  "sha2 0.10.9",
  "shellexpand",
+ "shieldd-sdk-custody",
+ "shieldd-sdk-fee",
+ "shieldd-sdk-ibc",
+ "shieldd-sdk-keys",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-transaction",
+ "shieldd-sdk-view",
+ "shieldd-sdk-wallet",
  "signature",
  "strum 0.25.0",
  "subtle-encoding",
@@ -4572,7 +4574,7 @@ dependencies = [
  "toml 0.8.23",
  "tonic",
  "tracing",
- "tracing-subscriber 0.3.19",
+ "tracing-subscriber 0.3.23",
  "uuid 1.17.0",
 ]
 
@@ -4614,7 +4616,7 @@ dependencies = [
  "time",
  "tokio",
  "tracing",
- "tracing-subscriber 0.3.19",
+ "tracing-subscriber 0.3.23",
 ]
 
 [[package]]
@@ -4660,7 +4662,7 @@ dependencies = [
  "test-log",
  "time",
  "tracing",
- "tracing-subscriber 0.3.19",
+ "tracing-subscriber 0.3.23",
  "uint 0.9.5",
 ]
 
@@ -4717,7 +4719,7 @@ dependencies = [
  "toml 0.8.23",
  "tonic",
  "tracing",
- "tracing-subscriber 0.3.19",
+ "tracing-subscriber 0.3.23",
 ]
 
 [[package]]
@@ -5518,7 +5520,7 @@ dependencies = [
  "lalrpop-util",
  "petgraph 0.6.5",
  "regex",
- "regex-syntax 0.8.5",
+ "regex-syntax",
  "string_cache",
  "term",
  "tiny-keccak",
@@ -5532,7 +5534,7 @@ version = "0.20.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "507460a910eb7b32ee961886ff48539633b788a36b65692b95f225b844c82553"
 dependencies = [
- "regex-automata 0.4.9",
+ "regex-automata",
 ]
 
 [[package]]
@@ -5661,7 +5663,7 @@ dependencies = [
  "generator",
  "scoped-tls",
  "tracing",
- "tracing-subscriber 0.3.19",
+ "tracing-subscriber 0.3.23",
 ]
 
 [[package]]
@@ -5744,11 +5746,11 @@ dependencies = [
 
 [[package]]
 name = "matchers"
-version = "0.1.0"
+version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8263075bb86c5a1b1427b5ae862e8889656f126e9f77c484496e8b47cf5c5558"
+checksum = "d1525a2a28c7f4fa0fc98bb91ae755d1e2d1505079e05539e35bc876b5d65ae9"
 dependencies = [
- "regex-automata 0.1.10",
+ "regex-automata",
 ]
 
 [[package]]
@@ -6674,12 +6676,11 @@ checksum = "549e471b99ccaf2f89101bec68f4d244457d5a95a9c3d0672e9564124397741d"
 
 [[package]]
 name = "nu-ansi-term"
-version = "0.46.0"
+version = "0.50.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "77a8165726e8236064dbb45459242600304b42a5ea24ee2948e18e023bf7ba84"
+checksum = "7957b9740744892f114936ab4a57b3f487491bbeafaf8083688b16841a4240e5"
 dependencies = [
- "overload",
- "winapi",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -6994,12 +6995,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e2355d85b9a3786f481747ced0e0ff2ba35213a1f9bd406ed906554d7af805a1"
 
 [[package]]
-name = "overload"
-version = "0.1.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b15813163c1d831bf4a13c3610c05c0d03b39feb07f7e09fa234dac9b15aaf39"
-
-[[package]]
 name = "owo-colors"
 version = "4.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -7221,844 +7216,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a8835c273a76a90455d7344889b0964598e3316e2a79ede8e36f16bdcf2228b8"
 dependencies = [
  "base64 0.13.1",
-]
-
-[[package]]
-name = "penumbra-sdk-app"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-ff",
- "ark-groth16",
- "ark-serialize",
- "async-trait",
- "base64 0.21.7",
- "bech32 0.8.1",
- "bincode",
- "bitvec",
- "blake2b_simd 1.0.3",
- "cfg-if",
- "decaf377",
- "decaf377-rdsa",
- "futures",
- "hex",
- "ibc-proto",
- "ibc-types",
- "ics23",
- "im",
- "jmt",
- "metrics",
- "once_cell",
- "parking_lot",
- "penumbra-sdk-asset",
- "penumbra-sdk-compact-block",
- "penumbra-sdk-compliance",
- "penumbra-sdk-fee",
- "penumbra-sdk-governance",
- "penumbra-sdk-ibc",
- "penumbra-sdk-keys",
- "penumbra-sdk-num",
- "penumbra-sdk-proof-aggregation",
- "penumbra-sdk-proof-params",
- "penumbra-sdk-proto",
- "penumbra-sdk-sct",
- "penumbra-sdk-shielded-pool",
- "penumbra-sdk-tct",
- "penumbra-sdk-tower-trace",
- "penumbra-sdk-transaction",
- "penumbra-sdk-txhash",
- "penumbra-sdk-validator",
- "prost",
- "rand_chacha 0.3.1",
- "rayon",
- "regex",
- "reqwest 0.12.20",
- "serde",
- "serde_json",
- "serde_unit_struct",
- "serde_with",
- "sha2 0.10.9",
- "smallvec",
- "tempfile",
- "tendermint",
- "tendermint-light-client-verifier",
- "tendermint-proto",
- "tokio",
- "tokio-util 0.7.15",
- "tower 0.4.13",
- "tower-abci",
- "tower-actor",
- "tower-service",
- "tracing",
- "url",
-]
-
-[[package]]
-name = "penumbra-sdk-asset"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-ff",
- "ark-r1cs-std",
- "ark-relations",
- "ark-serialize",
- "ark-std",
- "base64 0.21.7",
- "bech32 0.8.1",
- "blake2b_simd 1.0.3",
- "bytes",
- "decaf377",
- "decaf377-fmd",
- "decaf377-rdsa",
- "derivative",
- "ethnum",
- "getrandom 0.2.16",
- "hex",
- "ibig",
- "lazy_static",
- "num-bigint",
- "once_cell",
- "pbjson-types",
- "penumbra-sdk-num",
- "penumbra-sdk-proto",
- "poseidon377",
- "rand 0.8.5",
- "rand_core 0.6.4",
- "regex",
- "serde",
- "serde_with",
- "sha2 0.10.9",
- "thiserror 1.0.69",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-compact-block"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-ff",
- "async-trait",
- "blake2b_simd 1.0.3",
- "bytes",
- "decaf377-rdsa",
- "futures",
- "im",
- "metrics",
- "penumbra-sdk-compliance",
- "penumbra-sdk-fee",
- "penumbra-sdk-governance",
- "penumbra-sdk-ibc",
- "penumbra-sdk-proof-params",
- "penumbra-sdk-proto",
- "penumbra-sdk-sct",
- "penumbra-sdk-shielded-pool",
- "penumbra-sdk-tct",
- "rand 0.8.5",
- "rand_core 0.6.4",
- "serde",
- "tendermint",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-compliance"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "aes-gcm",
- "anyhow",
- "ark-ff",
- "ark-groth16",
- "ark-r1cs-std",
- "ark-relations",
- "ark-serialize",
- "ark-snark",
- "async-trait",
- "base64 0.21.7",
- "bincode",
- "blake2b_simd 1.0.3",
- "chacha20poly1305 0.9.1",
- "decaf377",
- "hex",
- "hkdf",
- "once_cell",
- "penumbra-sdk-asset",
- "penumbra-sdk-keys",
- "penumbra-sdk-num",
- "penumbra-sdk-proto",
- "penumbra-sdk-sct",
- "penumbra-sdk-tct",
- "penumbra-sdk-txhash",
- "poseidon377",
- "rand_core 0.6.4",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "tendermint",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-custody"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "argon2",
- "ark-ff",
- "ark-serialize",
- "base64 0.21.7",
- "blake2b_simd 1.0.3",
- "bytes",
- "chacha20poly1305 0.9.1",
- "decaf377",
- "decaf377-frost",
- "decaf377-ka",
- "decaf377-rdsa",
- "ed25519-consensus",
- "futures",
- "hex",
- "penumbra-sdk-governance",
- "penumbra-sdk-keys",
- "penumbra-sdk-proto",
- "penumbra-sdk-transaction",
- "penumbra-sdk-txhash",
- "penumbra-sdk-validator",
- "prost",
- "rand_core 0.6.4",
- "serde",
- "serde_json",
- "serde_with",
- "tokio",
- "tonic",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-fee"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-ff",
- "async-trait",
- "blake2b_simd 1.0.3",
- "bytes",
- "cnidarium",
- "cnidarium-component",
- "decaf377",
- "decaf377-rdsa",
- "im",
- "metrics",
- "penumbra-sdk-asset",
- "penumbra-sdk-num",
- "penumbra-sdk-proto",
- "rand 0.8.5",
- "rand_core 0.6.4",
- "serde",
- "tendermint",
- "tonic",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-governance"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-ff",
- "ark-groth16",
- "ark-r1cs-std",
- "ark-relations",
- "ark-serialize",
- "ark-snark",
- "async-stream",
- "async-trait",
- "base64 0.21.7",
- "blake2b_simd 1.0.3",
- "bytes",
- "decaf377",
- "decaf377-rdsa",
- "futures",
- "ibc-types",
- "im",
- "metrics",
- "once_cell",
- "pbjson-types",
- "penumbra-sdk-asset",
- "penumbra-sdk-compliance",
- "penumbra-sdk-ibc",
- "penumbra-sdk-keys",
- "penumbra-sdk-num",
- "penumbra-sdk-proof-params",
- "penumbra-sdk-proto",
- "penumbra-sdk-sct",
- "penumbra-sdk-shielded-pool",
- "penumbra-sdk-tct",
- "penumbra-sdk-txhash",
- "penumbra-sdk-validator",
- "poseidon377",
- "rand 0.8.5",
- "rand_chacha 0.3.1",
- "rand_core 0.6.4",
- "regex",
- "serde",
- "serde_json",
- "tap",
- "tendermint",
- "thiserror 1.0.69",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-ibc"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-ff",
- "async-trait",
- "base64 0.21.7",
- "blake2b_simd 1.0.3",
- "cnidarium",
- "futures",
- "hex",
- "ibc-proto",
- "ibc-types",
- "ics23",
- "metrics",
- "num-traits",
- "once_cell",
- "pbjson-types",
- "penumbra-sdk-asset",
- "penumbra-sdk-num",
- "penumbra-sdk-proto",
- "penumbra-sdk-sct",
- "penumbra-sdk-txhash",
- "prost",
- "regex",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "tendermint",
- "tendermint-light-client-verifier",
- "time",
- "tower 0.4.13",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-keys"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "aes",
- "anyhow",
- "ark-ff",
- "ark-r1cs-std",
- "ark-relations",
- "ark-serialize",
- "ark-std",
- "base64 0.21.7",
- "bech32 0.8.1",
- "bip32",
- "blake2b_simd 1.0.3",
- "bytes",
- "chacha20poly1305 0.9.1",
- "decaf377",
- "decaf377-fmd",
- "decaf377-ka",
- "decaf377-rdsa",
- "derivative",
- "ethnum",
- "f4jumble",
- "hex",
- "hmac",
- "ibig",
- "num-bigint",
- "once_cell",
- "pbkdf2 0.12.2",
- "penumbra-sdk-asset",
- "penumbra-sdk-proto",
- "penumbra-sdk-tct",
- "poseidon377",
- "rand 0.8.5",
- "rand_core 0.6.4",
- "regex",
- "serde",
- "sha2 0.10.9",
- "thiserror 1.0.69",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-num"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-ff",
- "ark-groth16",
- "ark-r1cs-std",
- "ark-relations",
- "ark-serialize",
- "ark-snark",
- "ark-std",
- "base64 0.21.7",
- "bech32 0.8.1",
- "blake2b_simd 1.0.3",
- "bytes",
- "decaf377",
- "decaf377-fmd",
- "decaf377-rdsa",
- "derivative",
- "ethnum",
- "hex",
- "ibig",
- "num-bigint",
- "once_cell",
- "penumbra-sdk-proto",
- "rand 0.8.5",
- "rand_core 0.6.4",
- "regex",
- "serde",
- "sha2 0.10.9",
- "thiserror 1.0.69",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-proof-aggregation"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-groth16",
- "ark-inner-products",
- "ark-ip-proofs",
- "ark-serialize",
- "bincode",
- "blake2 0.9.2",
- "decaf377",
- "digest 0.9.0",
- "hex",
- "penumbra-sdk-proof-params",
- "penumbra-sdk-proto",
- "penumbra-sdk-shielded-pool",
- "rand 0.8.5",
- "rand_chacha 0.3.1",
- "rayon",
- "serde",
- "sha2 0.10.9",
-]
-
-[[package]]
-name = "penumbra-sdk-proof-params"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-ec",
- "ark-ff",
- "ark-groth16",
- "ark-r1cs-std",
- "ark-relations",
- "ark-serialize",
- "ark-snark",
- "ark-std",
- "bech32 0.8.1",
- "decaf377",
- "hex",
- "num-bigint",
- "once_cell",
- "poseidon377",
- "rand 0.8.5",
- "rand_core 0.6.4",
- "regex",
- "reqwest 0.12.20",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-proto"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "async-trait",
- "bech32 0.8.1",
- "bytes",
- "cnidarium",
- "decaf377-fmd",
- "decaf377-rdsa",
- "futures",
- "hex",
- "http-body 1.0.1",
- "http-body-util",
- "ibc-proto",
- "ibc-types",
- "ics23",
- "pbjson",
- "pbjson-types",
- "pin-project",
- "prost",
- "serde",
- "serde_json",
- "subtle-encoding",
- "tendermint",
- "tonic",
- "tower 0.4.13",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-sct"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-ff",
- "ark-r1cs-std",
- "ark-relations",
- "ark-serialize",
- "async-trait",
- "bincode",
- "blake2b_simd 1.0.3",
- "bytes",
- "chrono",
- "cnidarium",
- "cnidarium-component",
- "decaf377",
- "decaf377-rdsa",
- "hex",
- "im",
- "metrics",
- "once_cell",
- "pbjson-types",
- "penumbra-sdk-keys",
- "penumbra-sdk-proto",
- "penumbra-sdk-tct",
- "penumbra-sdk-txhash",
- "poseidon377",
- "rand 0.8.5",
- "rand_core 0.6.4",
- "serde",
- "tendermint",
- "tonic",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-shielded-pool"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-ec",
- "ark-ff",
- "ark-groth16",
- "ark-r1cs-std",
- "ark-relations",
- "ark-serialize",
- "ark-snark",
- "async-stream",
- "async-trait",
- "base64 0.21.7",
- "blake2b_simd 1.0.3",
- "bytes",
- "chacha20poly1305 0.9.1",
- "decaf377",
- "decaf377-fmd",
- "decaf377-ka",
- "decaf377-rdsa",
- "futures",
- "hex",
- "ibc-proto",
- "ibc-types",
- "im",
- "jmt",
- "libloading",
- "metrics",
- "once_cell",
- "penumbra-sdk-asset",
- "penumbra-sdk-compliance",
- "penumbra-sdk-ibc",
- "penumbra-sdk-keys",
- "penumbra-sdk-num",
- "penumbra-sdk-proof-params",
- "penumbra-sdk-proto",
- "penumbra-sdk-sct",
- "penumbra-sdk-tct",
- "penumbra-sdk-txhash",
- "poseidon377",
- "prost",
- "rand 0.8.5",
- "rand_core 0.6.4",
- "regex",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "tap",
- "tendermint",
- "thiserror 1.0.69",
- "tonic",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-tct"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "ark-ed-on-bls12-377",
- "ark-ff",
- "ark-r1cs-std",
- "ark-relations",
- "ark-serialize",
- "async-trait",
- "blake2b_simd 1.0.3",
- "decaf377",
- "derivative",
- "futures",
- "getrandom 0.2.16",
- "hash_hasher",
- "hex",
- "im",
- "once_cell",
- "parking_lot",
- "penumbra-sdk-proto",
- "poseidon377",
- "rand 0.8.5",
- "serde",
- "thiserror 1.0.69",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-tower-trace"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "futures",
- "hex",
- "http 1.3.1",
- "pin-project",
- "pin-project-lite",
- "sha2 0.10.9",
- "tendermint",
- "tendermint-proto",
- "tokio",
- "tokio-stream",
- "tokio-util 0.7.15",
- "tonic",
- "tower 0.4.13",
- "tower-service",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-transaction"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-ff",
- "ark-serialize",
- "base64 0.21.7",
- "bech32 0.8.1",
- "blake2b_simd 1.0.3",
- "bytes",
- "chacha20poly1305 0.9.1",
- "decaf377",
- "decaf377-fmd",
- "decaf377-ka",
- "decaf377-rdsa",
- "derivative",
- "hex",
- "ibc-proto",
- "ibc-types",
- "num-bigint",
- "once_cell",
- "pbjson-types",
- "penumbra-sdk-asset",
- "penumbra-sdk-compliance",
- "penumbra-sdk-fee",
- "penumbra-sdk-governance",
- "penumbra-sdk-ibc",
- "penumbra-sdk-keys",
- "penumbra-sdk-num",
- "penumbra-sdk-proof-aggregation",
- "penumbra-sdk-proof-params",
- "penumbra-sdk-proto",
- "penumbra-sdk-sct",
- "penumbra-sdk-shielded-pool",
- "penumbra-sdk-tct",
- "penumbra-sdk-txhash",
- "penumbra-sdk-validator",
- "poseidon377",
- "rand 0.8.5",
- "rand_core 0.6.4",
- "regex",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "thiserror 1.0.69",
- "tokio",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-txhash"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "blake2b_simd 1.0.3",
- "getrandom 0.2.16",
- "hex",
- "penumbra-sdk-proto",
- "penumbra-sdk-tct",
- "serde",
-]
-
-[[package]]
-name = "penumbra-sdk-validator"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-ff",
- "ark-groth16",
- "ark-r1cs-std",
- "ark-relations",
- "ark-serialize",
- "ark-snark",
- "base64 0.21.7",
- "bech32 0.8.1",
- "bitvec",
- "decaf377",
- "decaf377-rdsa",
- "hex",
- "once_cell",
- "penumbra-sdk-asset",
- "penumbra-sdk-compliance",
- "penumbra-sdk-keys",
- "penumbra-sdk-num",
- "penumbra-sdk-proof-params",
- "penumbra-sdk-proto",
- "penumbra-sdk-sct",
- "penumbra-sdk-shielded-pool",
- "penumbra-sdk-tct",
- "penumbra-sdk-txhash",
- "rand_chacha 0.3.1",
- "rand_core 0.6.4",
- "regex",
- "serde",
- "serde_unit_struct",
- "serde_with",
- "sha2 0.10.9",
- "tap",
- "tendermint",
- "tracing",
-]
-
-[[package]]
-name = "penumbra-sdk-view"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-std",
- "async-stream",
- "async-trait",
- "bytes",
- "camino",
- "cnidarium",
- "decaf377",
- "digest 0.9.0",
- "ed25519-consensus",
- "futures",
- "genawaiter",
- "hex",
- "ibc-types",
- "metrics",
- "once_cell",
- "parking_lot",
- "pbjson-types",
- "penumbra-sdk-app",
- "penumbra-sdk-asset",
- "penumbra-sdk-compact-block",
- "penumbra-sdk-compliance",
- "penumbra-sdk-fee",
- "penumbra-sdk-governance",
- "penumbra-sdk-ibc",
- "penumbra-sdk-keys",
- "penumbra-sdk-num",
- "penumbra-sdk-proto",
- "penumbra-sdk-sct",
- "penumbra-sdk-shielded-pool",
- "penumbra-sdk-tct",
- "penumbra-sdk-transaction",
- "penumbra-sdk-validator",
- "prost",
- "r2d2",
- "r2d2_sqlite",
- "rand 0.8.5",
- "rand_core 0.6.4",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "tap",
- "tendermint",
- "tokio",
- "tokio-stream",
- "tonic",
- "tracing",
- "tracing-subscriber 0.3.19",
- "url",
-]
-
-[[package]]
-name = "penumbra-sdk-wallet"
-version = "2.1.0"
-source = "git+https://github.com/mizufinance/penumbra.git?rev=2e5423bba03e4dbe51a43de0cb34b8be737498df#2e5423bba03e4dbe51a43de0cb34b8be737498df"
-dependencies = [
- "anyhow",
- "ark-std",
- "bincode",
- "bytes",
- "decaf377",
- "hex",
- "penumbra-sdk-app",
- "penumbra-sdk-asset",
- "penumbra-sdk-custody",
- "penumbra-sdk-fee",
- "penumbra-sdk-governance",
- "penumbra-sdk-keys",
- "penumbra-sdk-num",
- "penumbra-sdk-proto",
- "penumbra-sdk-sct",
- "penumbra-sdk-tct",
- "penumbra-sdk-transaction",
- "penumbra-sdk-validator",
- "penumbra-sdk-view",
- "pin-project",
- "rand 0.8.5",
- "rand_core 0.6.4",
- "serde",
- "serde_json",
- "tokio",
- "tonic",
- "tower 0.4.13",
- "tracing",
 ]
 
 [[package]]
@@ -8464,7 +7621,7 @@ dependencies = [
  "rand 0.9.1",
  "rand_chacha 0.9.0",
  "rand_xorshift",
- "regex-syntax 0.8.5",
+ "regex-syntax",
  "unarray",
 ]
 
@@ -8734,17 +7891,8 @@ checksum = "b544ef1b4eac5dc2db33ea63606ae9ffcfac26c1416a2806ae0bf5f56b201191"
 dependencies = [
  "aho-corasick",
  "memchr",
- "regex-automata 0.4.9",
- "regex-syntax 0.8.5",
-]
-
-[[package]]
-name = "regex-automata"
-version = "0.1.10"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6c230d73fb8d8c1b9c0b3135c5142a8acee3a0558fb8db5cf1cb65f8d7862132"
-dependencies = [
- "regex-syntax 0.6.29",
+ "regex-automata",
+ "regex-syntax",
 ]
 
 [[package]]
@@ -8755,14 +7903,8 @@ checksum = "809e8dc61f6de73b46c85f4c96486310fe304c434cfa43669d7b40f711150908"
 dependencies = [
  "aho-corasick",
  "memchr",
- "regex-syntax 0.8.5",
+ "regex-syntax",
 ]
-
-[[package]]
-name = "regex-syntax"
-version = "0.6.29"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f162c6dd7b008981e4d40210aca20b4bd0f9b60ca9271061b07f78537722f2e1"
 
 [[package]]
 name = "regex-syntax"
@@ -8830,7 +7972,6 @@ dependencies = [
  "base64 0.22.1",
  "bytes",
  "encoding_rs",
- "futures-channel",
  "futures-core",
  "futures-util",
  "h2 0.4.10",
@@ -9815,6 +8956,855 @@ dependencies = [
 ]
 
 [[package]]
+name = "shieldd-sdk-app"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-ff",
+ "ark-groth16",
+ "ark-serialize",
+ "async-trait",
+ "base64 0.21.7",
+ "bech32 0.8.1",
+ "bincode",
+ "bitvec",
+ "blake2b_simd 1.0.3",
+ "cfg-if",
+ "decaf377",
+ "decaf377-rdsa",
+ "futures",
+ "hex",
+ "ibc-proto",
+ "ibc-types",
+ "ics23",
+ "im",
+ "jmt",
+ "metrics",
+ "once_cell",
+ "parking_lot",
+ "prost",
+ "rand_chacha 0.3.1",
+ "rayon",
+ "regex",
+ "reqwest 0.12.20",
+ "serde",
+ "serde_json",
+ "serde_unit_struct",
+ "serde_with",
+ "sha2 0.10.9",
+ "shieldd-sdk-asset",
+ "shieldd-sdk-compact-block",
+ "shieldd-sdk-compliance",
+ "shieldd-sdk-fee",
+ "shieldd-sdk-governance",
+ "shieldd-sdk-ibc",
+ "shieldd-sdk-keys",
+ "shieldd-sdk-num",
+ "shieldd-sdk-proof-aggregation",
+ "shieldd-sdk-proof-params",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-sct",
+ "shieldd-sdk-shielded-pool",
+ "shieldd-sdk-tct",
+ "shieldd-sdk-tower-trace",
+ "shieldd-sdk-transaction",
+ "shieldd-sdk-txhash",
+ "shieldd-sdk-validator",
+ "smallvec",
+ "tempfile",
+ "tendermint",
+ "tendermint-light-client-verifier",
+ "tendermint-proto",
+ "tokio",
+ "tokio-util 0.7.15",
+ "tower 0.4.13",
+ "tower-abci",
+ "tower-actor",
+ "tower-service",
+ "tracing",
+ "url",
+]
+
+[[package]]
+name = "shieldd-sdk-asset"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-ff",
+ "ark-r1cs-std",
+ "ark-relations",
+ "ark-serialize",
+ "ark-std",
+ "base64 0.21.7",
+ "bech32 0.8.1",
+ "blake2b_simd 1.0.3",
+ "bytes",
+ "decaf377",
+ "decaf377-fmd",
+ "decaf377-rdsa",
+ "derivative",
+ "ethnum",
+ "getrandom 0.2.16",
+ "hex",
+ "ibig",
+ "lazy_static",
+ "num-bigint",
+ "once_cell",
+ "pbjson-types",
+ "poseidon377",
+ "rand 0.8.5",
+ "rand_core 0.6.4",
+ "regex",
+ "serde",
+ "serde_with",
+ "sha2 0.10.9",
+ "shieldd-sdk-num",
+ "shieldd-sdk-proto",
+ "thiserror 1.0.69",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-compact-block"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-ff",
+ "async-trait",
+ "blake2b_simd 1.0.3",
+ "bytes",
+ "decaf377-rdsa",
+ "futures",
+ "im",
+ "metrics",
+ "rand 0.8.5",
+ "rand_core 0.6.4",
+ "serde",
+ "shieldd-sdk-compliance",
+ "shieldd-sdk-fee",
+ "shieldd-sdk-governance",
+ "shieldd-sdk-ibc",
+ "shieldd-sdk-proof-params",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-sct",
+ "shieldd-sdk-shielded-pool",
+ "shieldd-sdk-tct",
+ "tendermint",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-compliance"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "aes-gcm",
+ "anyhow",
+ "ark-ff",
+ "ark-groth16",
+ "ark-r1cs-std",
+ "ark-relations",
+ "ark-serialize",
+ "ark-snark",
+ "async-trait",
+ "base64 0.21.7",
+ "bincode",
+ "blake2b_simd 1.0.3",
+ "chacha20poly1305 0.9.1",
+ "decaf377",
+ "decaf377-rdsa",
+ "futures",
+ "hex",
+ "hkdf",
+ "once_cell",
+ "poseidon377",
+ "rand_core 0.6.4",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "shieldd-sdk-asset",
+ "shieldd-sdk-keys",
+ "shieldd-sdk-num",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-sct",
+ "shieldd-sdk-tct",
+ "shieldd-sdk-txhash",
+ "tendermint",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-custody"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "argon2",
+ "ark-ff",
+ "ark-serialize",
+ "base64 0.21.7",
+ "blake2b_simd 1.0.3",
+ "bytes",
+ "chacha20poly1305 0.9.1",
+ "decaf377",
+ "decaf377-frost",
+ "decaf377-ka",
+ "decaf377-rdsa",
+ "ed25519-consensus",
+ "futures",
+ "hex",
+ "prost",
+ "rand_core 0.6.4",
+ "serde",
+ "serde_json",
+ "serde_with",
+ "shieldd-sdk-governance",
+ "shieldd-sdk-keys",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-transaction",
+ "shieldd-sdk-txhash",
+ "shieldd-sdk-validator",
+ "tokio",
+ "tonic",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-fee"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-ff",
+ "async-trait",
+ "blake2b_simd 1.0.3",
+ "bytes",
+ "cnidarium",
+ "cnidarium-component",
+ "decaf377",
+ "decaf377-rdsa",
+ "im",
+ "metrics",
+ "rand 0.8.5",
+ "rand_core 0.6.4",
+ "serde",
+ "shieldd-sdk-asset",
+ "shieldd-sdk-num",
+ "shieldd-sdk-proto",
+ "tendermint",
+ "tonic",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-governance"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-ff",
+ "ark-groth16",
+ "ark-r1cs-std",
+ "ark-relations",
+ "ark-serialize",
+ "ark-snark",
+ "async-stream",
+ "async-trait",
+ "base64 0.21.7",
+ "blake2b_simd 1.0.3",
+ "bytes",
+ "decaf377",
+ "decaf377-rdsa",
+ "futures",
+ "ibc-types",
+ "im",
+ "metrics",
+ "once_cell",
+ "pbjson-types",
+ "poseidon377",
+ "rand 0.8.5",
+ "rand_chacha 0.3.1",
+ "rand_core 0.6.4",
+ "regex",
+ "serde",
+ "serde_json",
+ "shieldd-sdk-asset",
+ "shieldd-sdk-compliance",
+ "shieldd-sdk-ibc",
+ "shieldd-sdk-keys",
+ "shieldd-sdk-num",
+ "shieldd-sdk-proof-params",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-sct",
+ "shieldd-sdk-shielded-pool",
+ "shieldd-sdk-tct",
+ "shieldd-sdk-txhash",
+ "shieldd-sdk-validator",
+ "tap",
+ "tendermint",
+ "thiserror 1.0.69",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-ibc"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-ff",
+ "async-trait",
+ "base64 0.21.7",
+ "blake2b_simd 1.0.3",
+ "cnidarium",
+ "futures",
+ "hex",
+ "ibc-proto",
+ "ibc-types",
+ "ics23",
+ "metrics",
+ "num-traits",
+ "once_cell",
+ "pbjson-types",
+ "prost",
+ "regex",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "shieldd-sdk-asset",
+ "shieldd-sdk-num",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-sct",
+ "shieldd-sdk-txhash",
+ "tendermint",
+ "tendermint-light-client-verifier",
+ "time",
+ "tower 0.4.13",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-keys"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "aes",
+ "anyhow",
+ "ark-ff",
+ "ark-r1cs-std",
+ "ark-relations",
+ "ark-serialize",
+ "ark-std",
+ "base64 0.21.7",
+ "bech32 0.8.1",
+ "bip32",
+ "blake2b_simd 1.0.3",
+ "bytes",
+ "chacha20poly1305 0.9.1",
+ "decaf377",
+ "decaf377-fmd",
+ "decaf377-ka",
+ "decaf377-rdsa",
+ "derivative",
+ "ethnum",
+ "f4jumble",
+ "hex",
+ "hmac",
+ "ibig",
+ "num-bigint",
+ "once_cell",
+ "pbkdf2 0.12.2",
+ "poseidon377",
+ "rand 0.8.5",
+ "rand_core 0.6.4",
+ "regex",
+ "serde",
+ "sha2 0.10.9",
+ "shieldd-sdk-asset",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-tct",
+ "thiserror 1.0.69",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-num"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-ff",
+ "ark-groth16",
+ "ark-r1cs-std",
+ "ark-relations",
+ "ark-serialize",
+ "ark-snark",
+ "ark-std",
+ "base64 0.21.7",
+ "bech32 0.8.1",
+ "blake2b_simd 1.0.3",
+ "bytes",
+ "decaf377",
+ "decaf377-fmd",
+ "decaf377-rdsa",
+ "derivative",
+ "ethnum",
+ "hex",
+ "ibig",
+ "num-bigint",
+ "once_cell",
+ "rand 0.8.5",
+ "rand_core 0.6.4",
+ "regex",
+ "serde",
+ "sha2 0.10.9",
+ "shieldd-sdk-proto",
+ "thiserror 1.0.69",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-proof-aggregation"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-groth16",
+ "ark-inner-products",
+ "ark-ip-proofs",
+ "ark-serialize",
+ "bincode",
+ "blake2 0.9.2",
+ "decaf377",
+ "digest 0.9.0",
+ "hex",
+ "rand 0.8.5",
+ "rand_chacha 0.3.1",
+ "rayon",
+ "serde",
+ "sha2 0.10.9",
+ "shieldd-sdk-proof-aggregation-trace-schema",
+ "shieldd-sdk-proof-params",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-shielded-pool",
+]
+
+[[package]]
+name = "shieldd-sdk-proof-aggregation-trace-schema"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+
+[[package]]
+name = "shieldd-sdk-proof-params"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-ec",
+ "ark-ff",
+ "ark-groth16",
+ "ark-r1cs-std",
+ "ark-relations",
+ "ark-serialize",
+ "ark-snark",
+ "ark-std",
+ "bech32 0.8.1",
+ "decaf377",
+ "hex",
+ "num-bigint",
+ "once_cell",
+ "poseidon377",
+ "rand 0.8.5",
+ "rand_core 0.6.4",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-proto"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "async-trait",
+ "bech32 0.8.1",
+ "bytes",
+ "cnidarium",
+ "decaf377-fmd",
+ "decaf377-rdsa",
+ "futures",
+ "hex",
+ "http-body 1.0.1",
+ "http-body-util",
+ "ibc-proto",
+ "ibc-types",
+ "ics23",
+ "pbjson",
+ "pbjson-types",
+ "pin-project",
+ "prost",
+ "serde",
+ "serde_json",
+ "subtle-encoding",
+ "tendermint",
+ "tonic",
+ "tower 0.4.13",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-sct"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-ff",
+ "ark-r1cs-std",
+ "ark-relations",
+ "ark-serialize",
+ "async-trait",
+ "bincode",
+ "blake2b_simd 1.0.3",
+ "borsh",
+ "bytes",
+ "chrono",
+ "cnidarium",
+ "cnidarium-component",
+ "decaf377",
+ "decaf377-rdsa",
+ "futures",
+ "hex",
+ "im",
+ "jmt",
+ "metrics",
+ "once_cell",
+ "pbjson-types",
+ "poseidon377",
+ "rand 0.8.5",
+ "rand_core 0.6.4",
+ "serde",
+ "sha2 0.10.9",
+ "shieldd-sdk-keys",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-tct",
+ "shieldd-sdk-txhash",
+ "tendermint",
+ "tokio",
+ "tonic",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-shielded-pool"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-ec",
+ "ark-ff",
+ "ark-groth16",
+ "ark-r1cs-std",
+ "ark-relations",
+ "ark-serialize",
+ "ark-snark",
+ "async-stream",
+ "async-trait",
+ "base64 0.21.7",
+ "blake2b_simd 1.0.3",
+ "bytes",
+ "chacha20poly1305 0.9.1",
+ "decaf377",
+ "decaf377-fmd",
+ "decaf377-ka",
+ "decaf377-rdsa",
+ "futures",
+ "hex",
+ "ibc-proto",
+ "ibc-types",
+ "im",
+ "jmt",
+ "libloading",
+ "metrics",
+ "once_cell",
+ "poseidon377",
+ "prost",
+ "rand 0.8.5",
+ "rand_core 0.6.4",
+ "regex",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "shieldd-sdk-asset",
+ "shieldd-sdk-compliance",
+ "shieldd-sdk-ibc",
+ "shieldd-sdk-keys",
+ "shieldd-sdk-num",
+ "shieldd-sdk-proof-params",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-sct",
+ "shieldd-sdk-tct",
+ "shieldd-sdk-txhash",
+ "tap",
+ "tendermint",
+ "thiserror 1.0.69",
+ "tonic",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-tct"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "ark-ed-on-bls12-377",
+ "ark-ff",
+ "ark-r1cs-std",
+ "ark-relations",
+ "ark-serialize",
+ "async-trait",
+ "blake2b_simd 1.0.3",
+ "decaf377",
+ "derivative",
+ "futures",
+ "getrandom 0.2.16",
+ "hash_hasher",
+ "hex",
+ "im",
+ "once_cell",
+ "parking_lot",
+ "poseidon377",
+ "rand 0.8.5",
+ "serde",
+ "shieldd-sdk-proto",
+ "thiserror 1.0.69",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-tower-trace"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "futures",
+ "hex",
+ "http 1.3.1",
+ "pin-project",
+ "pin-project-lite",
+ "sha2 0.10.9",
+ "tendermint",
+ "tendermint-proto",
+ "tokio",
+ "tokio-stream",
+ "tokio-util 0.7.15",
+ "tonic",
+ "tower 0.4.13",
+ "tower-service",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-transaction"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-ff",
+ "ark-serialize",
+ "base64 0.21.7",
+ "bech32 0.8.1",
+ "blake2b_simd 1.0.3",
+ "bytes",
+ "chacha20poly1305 0.9.1",
+ "decaf377",
+ "decaf377-fmd",
+ "decaf377-ka",
+ "decaf377-rdsa",
+ "derivative",
+ "hex",
+ "ibc-proto",
+ "ibc-types",
+ "num-bigint",
+ "once_cell",
+ "pbjson-types",
+ "poseidon377",
+ "rand 0.8.5",
+ "rand_core 0.6.4",
+ "regex",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "shieldd-sdk-asset",
+ "shieldd-sdk-compliance",
+ "shieldd-sdk-fee",
+ "shieldd-sdk-governance",
+ "shieldd-sdk-ibc",
+ "shieldd-sdk-keys",
+ "shieldd-sdk-num",
+ "shieldd-sdk-proof-aggregation",
+ "shieldd-sdk-proof-params",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-sct",
+ "shieldd-sdk-shielded-pool",
+ "shieldd-sdk-tct",
+ "shieldd-sdk-txhash",
+ "shieldd-sdk-validator",
+ "thiserror 1.0.69",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-txhash"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "blake2b_simd 1.0.3",
+ "getrandom 0.2.16",
+ "hex",
+ "serde",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-tct",
+]
+
+[[package]]
+name = "shieldd-sdk-validator"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-ff",
+ "ark-groth16",
+ "ark-r1cs-std",
+ "ark-relations",
+ "ark-serialize",
+ "ark-snark",
+ "base64 0.21.7",
+ "bech32 0.8.1",
+ "bitvec",
+ "decaf377",
+ "decaf377-rdsa",
+ "hex",
+ "once_cell",
+ "rand_chacha 0.3.1",
+ "rand_core 0.6.4",
+ "regex",
+ "serde",
+ "serde_unit_struct",
+ "serde_with",
+ "sha2 0.10.9",
+ "shieldd-sdk-asset",
+ "shieldd-sdk-compliance",
+ "shieldd-sdk-keys",
+ "shieldd-sdk-num",
+ "shieldd-sdk-proof-params",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-sct",
+ "shieldd-sdk-shielded-pool",
+ "shieldd-sdk-tct",
+ "shieldd-sdk-txhash",
+ "tap",
+ "tendermint",
+ "tracing",
+]
+
+[[package]]
+name = "shieldd-sdk-view"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-std",
+ "async-stream",
+ "async-trait",
+ "bytes",
+ "camino",
+ "cnidarium",
+ "decaf377",
+ "digest 0.9.0",
+ "ed25519-consensus",
+ "futures",
+ "genawaiter",
+ "hex",
+ "ibc-types",
+ "metrics",
+ "once_cell",
+ "parking_lot",
+ "pbjson-types",
+ "prost",
+ "r2d2",
+ "r2d2_sqlite",
+ "rand 0.8.5",
+ "rand_core 0.6.4",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "shieldd-sdk-app",
+ "shieldd-sdk-asset",
+ "shieldd-sdk-compact-block",
+ "shieldd-sdk-compliance",
+ "shieldd-sdk-fee",
+ "shieldd-sdk-governance",
+ "shieldd-sdk-ibc",
+ "shieldd-sdk-keys",
+ "shieldd-sdk-num",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-sct",
+ "shieldd-sdk-shielded-pool",
+ "shieldd-sdk-tct",
+ "shieldd-sdk-transaction",
+ "shieldd-sdk-validator",
+ "tap",
+ "tendermint",
+ "tokio",
+ "tokio-stream",
+ "tonic",
+ "tracing",
+ "tracing-subscriber 0.3.23",
+ "url",
+]
+
+[[package]]
+name = "shieldd-sdk-wallet"
+version = "2.1.0"
+source = "git+https://github.com/mizufinance/shieldd.git?rev=778ce3c85#778ce3c85819e952af25bb5f1a40d6a0e4d02038"
+dependencies = [
+ "anyhow",
+ "ark-std",
+ "bincode",
+ "bytes",
+ "decaf377",
+ "hex",
+ "pin-project",
+ "rand 0.8.5",
+ "rand_core 0.6.4",
+ "serde",
+ "serde_json",
+ "shieldd-sdk-app",
+ "shieldd-sdk-asset",
+ "shieldd-sdk-custody",
+ "shieldd-sdk-fee",
+ "shieldd-sdk-governance",
+ "shieldd-sdk-keys",
+ "shieldd-sdk-num",
+ "shieldd-sdk-proto",
+ "shieldd-sdk-sct",
+ "shieldd-sdk-tct",
+ "shieldd-sdk-transaction",
+ "shieldd-sdk-validator",
+ "shieldd-sdk-view",
+ "tokio",
+ "tonic",
+ "tower 0.4.13",
+ "tracing",
+]
+
+[[package]]
 name = "shlex"
 version = "1.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -10450,7 +10440,7 @@ checksum = "e7f46083d221181166e5b6f6b1e5f1d499f3a76888826e6cb1d057554157cd0f"
 dependencies = [
  "env_logger",
  "test-log-macros",
- "tracing-subscriber 0.3.19",
+ "tracing-subscriber 0.3.23",
 ]
 
 [[package]]
@@ -10965,9 +10955,9 @@ checksum = "8df9b6e13f2d32c91b9bd719c00d1958837bc7dec474d94952798cc8e69eeec3"
 
 [[package]]
 name = "tracing"
-version = "0.1.41"
+version = "0.1.44"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "784e0ac535deb450455cbfa28a6f0df145ea1bb7ae51b821cf5e7927fdcfbdd0"
+checksum = "63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100"
 dependencies = [
  "log",
  "pin-project-lite",
@@ -10977,9 +10967,9 @@ dependencies = [
 
 [[package]]
 name = "tracing-attributes"
-version = "0.1.30"
+version = "0.1.31"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "81383ab64e72a7a8b8e13130c49e3dab29def6d0c7d76a03087b3cf71c5c6903"
+checksum = "7490cfa5ec963746568740651ac6781f701c9c5ea257c58e057f3ba8cf69e8da"
 dependencies = [
  "proc-macro2 1.0.95",
  "quote",
@@ -10988,9 +10978,9 @@ dependencies = [
 
 [[package]]
 name = "tracing-core"
-version = "0.1.34"
+version = "0.1.36"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b9d12581f227e93f094d3af2ae690a574abb8a2b9b7a96e7cfe9647b2b617678"
+checksum = "db97caf9d906fbde555dd62fa95ddba9eecfd14cb388e4f491a66d74cd5fb79a"
 dependencies = [
  "once_cell",
  "valuable",
@@ -11003,7 +10993,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8b1581020d7a273442f5b45074a6a57d5757ad0a47dac0e9f0bd57b81936f3db"
 dependencies = [
  "tracing",
- "tracing-subscriber 0.3.19",
+ "tracing-subscriber 0.3.23",
 ]
 
 [[package]]
@@ -11059,14 +11049,14 @@ dependencies = [
 
 [[package]]
 name = "tracing-subscriber"
-version = "0.3.19"
+version = "0.3.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e8189decb5ac0fa7bc8b96b7cb9b2701d60d48805aca84a238004d665fcc4008"
+checksum = "cb7f578e5945fb242538965c2d0b04418d38ec25c79d160cd279bf0731c8d319"
 dependencies = [
  "matchers",
  "nu-ansi-term",
  "once_cell",
- "regex",
+ "regex-automata",
  "serde",
  "serde_json",
  "sharded-slab",
